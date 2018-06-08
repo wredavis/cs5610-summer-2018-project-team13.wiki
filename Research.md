@@ -1,0 +1,2 @@
+Research topics for your project and create a wiki page called RESEARCH that describes at least 3 alternate topics your team is considering. For each of the topics, provide at least a paragraph for each of the following: Problem statement, Target audience, Solution proposal, Data source(s). Where data source is an API freely accessible on the Web through technologies such as AJAX, REST, or SOAP. 
+
